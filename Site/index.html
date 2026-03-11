@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Magazin Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Banner -->
+    <header class="banner">
+        <div class="banner-content">
+            <h1 class="banner-title">ShopHub</h1>
+            <p class="banner-subtitle">Produse de Calitate - Livrare Rapidă</p>
+        </div>
+        <div class="cart-icon-container">
+            <button class="cart-icon" id="cartBtn">
+                <span class="cart-icon-text">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Products Grid -->
+        <section class="products-section">
+            <h2 class="section-title">Produse Disponibile</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Produsele vor fi încărcate din JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Coșul Dumneavoastră</h2>
+                <button class="close-modal" id="closeCartBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-items" id="cartItems">
+                    <p class="empty-cart">Coșul este gol</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <strong>Total: </strong>
+                    <span id="cartTotal">0 RON</span>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Plasează Comanda</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Date de Contact</h3>
+                <div class="contact-info">
+                    <a href="tel:+40712345678" class="contact-link">
+                        <span class="contact-icon">📱</span>
+                        <span>+40 712 345 678</span>
+                    </a>
+                    <a href="mailto:info@shophub.ro" class="contact-link">
+                        <span class="contact-icon">✉️</span>
+                        <span>info@shophub.ro</span>
+                    </a>
+                    <a href="https://instagram.com/shophub" target="_blank" class="contact-link">
+                        <span class="contact-icon">📷</span>
+                        <span>@shophub</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <p>&copy; 2026 ShopHub. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
